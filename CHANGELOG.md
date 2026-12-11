@@ -1,3 +1,9 @@
+# 5.3.2-ai-assistant.1
+## FEATURE
+- AI Shopping Assistant
+  - Introduced new components `ff-ai-assistant` and `ff-ai-assistant-launcher`.
+
+
 # 5.3.2
 ## FIX
 - Tracking with partially defined field roles threw an error.
